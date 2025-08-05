@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart AI Content Generator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="form-section">
+        <h2>📝 AI Content Generator</h2>
+
+        <div class="form-group">
+          <label>Category</label>
+          <select id="category">
+            <option>Marketing</option>
+            <option>Technology</option>
+            <option>Education</option>
+            <option>Health</option>
+            <option>Finance</option>
+            <option>Travel</option>
+            <option>Entertainment</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Type</label>
+          <select id="type">
+            <option>Blog Post</option>
+            <option>Social Media Post</option>
+            <option>Email</option>
+            <option>Product Description</option>
+            <option>Ad Copy</option>
+            <option>Newsletter</option>
+            <option>Video Script</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Tone</label>
+          <select id="tone">
+            <option>Professional</option>
+            <option>Funny</option>
+            <option>Casual</option>
+            <option>Inspiring</option>
+            <option>Empathetic</option>
+            <option>Bold</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Keywords</label>
+          <input
+            type="text"
+            id="keywords"
+            placeholder="e.g., AI, SEO, Automation"
+          />
+        </div>
+
+        <div class="form-group">
+          <label>Description</label>
+          <textarea
+            id="description"
+            placeholder="Brief content goal..."
+          ></textarea>
+        </div>
+
+        <div class="form-group">
+          <label>Call to Action</label>
+          <input type="text" id="cta" placeholder="e.g., Buy Now, Learn More" />
+        </div>
+
+        <div class="form-group">
+          <label>Word Count</label>
+          <input type="number" id="wordCount" placeholder="e.g., 500" />
+        </div>
+
+        <button onclick="generateContent()">🚀 Generate Content</button>
+      </div>
+
+      <div class="output-section">
+        <button class="copy-btn" onclick="copyText()">📋 Copy</button>
+        <div id="output" class="output-box">
+          AI-generated content will appear here...
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
